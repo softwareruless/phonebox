@@ -2145,3 +2145,5 @@ Bytes are hexadecimal, offsets start at zero and unspecified bytes are zero.
 - **No telemetry**: no accounts, no analytics, no crash reports. The [privacy policy](../PRIVACY.md) lists every
   connection the agent and the app make (update check, weather, the widgets that use public APIs) and how to turn
   each one off.
+
+<!-- trial -->
